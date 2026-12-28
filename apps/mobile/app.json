@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Wings",
+    "slug": "wings",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#14251B",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.wings.prototype"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
