@@ -7,9 +7,11 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 node_modules/
+.venv/
 dist/
 build/
 coverage/
 .expo/
 *.log
+*.db
 .DS_Store
