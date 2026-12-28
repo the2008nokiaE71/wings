@@ -4,11 +4,22 @@ Wings is a prototype professional birding app designed for low-end hardware, lim
 
 ## Prototype architecture
 
-- `apps/mobile`: native iOS and Android client built with React Native and Expo.
-- `apps/api`: FastAPI backend with Postgres storage for optional sighting synchronization.
+- `apps/mobile/android`: native Android client built with Java and the Android SDK.
+- `apps/api`: planned FastAPI backend with Postgres storage for optional sighting synchronization.
 
-The mobile prototype uses local SQLite storage, curated offline bird packs, compressed media, a personal sightings list, and a deep camo green interface. The real application build will be performed with the Mistral CLI on a developer computer.
+The Android prototype includes a curated offline bird catalog, a persistent personal bird list, and a deep camo green interface. It uses only Android framework APIs and requires no network permission.
+
+## Android prototype
+
+Open `apps/mobile/android` in Android Studio, or build with JDK 17 and Android SDK 35:
+
+```bash
+cd apps/mobile/android
+./gradlew assembleDebug
+```
+
+The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Status
 
-Initial prototype scaffold.
+Basic Android prototype with an offline bird catalog and personal bird list.

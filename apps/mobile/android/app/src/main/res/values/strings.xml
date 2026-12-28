@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wings</string>
+    <string name="header_subtitle">Offline birding companion</string>
+    <string name="tab_birds">Birds</string>
+    <string name="tab_my_list">My list</string>
+    <string name="add">+ Add</string>
+    <string name="remove">Remove</string>
+    <string name="empty_sightings">No birds added yet.\nOpen Birds and tap + Add.</string>
+    <string name="bird_icon">Bird icon</string>
+    <string name="offline_birds">%1$d offline birds</string>
+    <string name="my_list_count">%1$d in my list</string>
+</resources>
